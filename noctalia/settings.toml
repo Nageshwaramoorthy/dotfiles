@@ -1,0 +1,98 @@
+config_version = 20
+
+[bar.default]
+auto_hide = true
+center = [ "clock", "widget" ]
+end = [
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+start = [ "launcher", "wallpaper", "workspaces", "widget_2" ]
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[lockscreen]
+blurred_desktop = false
+enabled = true
+wallpaper = "/home/nagesh/Pictures/Wallpapers/a_car_parked_in_a_field_with_trees_and_a_crescent_moon_in_the_sky.png"
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 768.00006103515625
+    cy = 741.5999755859375
+    output = "eDP-1"
+    placement_height = 960.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "blackbartblues/keymap", "fr4j4/hyprland-minimize" ]
+
+[theme]
+builtin = "Noctalia"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+[wallpaper.default]
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+
+[wallpaper.last]
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+
+[widget.widget]
+type = "blackbartblues/keymap:widget"
+
+[widget.widget_2]
+type = "omerfuyar/plugin-hub:widget"
