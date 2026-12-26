@@ -15,17 +15,15 @@ end = [
     "control-center",
     "session"
 ]
-start = [ "launcher", "wallpaper", "workspaces", "widget_2" ]
-
+start = [ "launcher", "wallpaper", "workspaces" ]
 [desktop_widgets]
-enabled = false
 schema_version = 2
 widget_order = []
 
     [desktop_widgets.grid]
     cell_size = 16
     major_interval = 4
-    visible = true
+    visible = false
 
     [desktop_widgets.widget]
 
@@ -78,21 +76,21 @@ enabled = [ "blackbartblues/keymap", "fr4j4/hyprland-minimize" ]
 
 [theme]
 builtin = "Noctalia"
-mode = "dark"
+community_palette = "Oxocarbon"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
 [wallpaper.default]
-path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-wyoywq_1920x1200.png"
 
 [wallpaper.last]
-path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-wyoywq_1920x1200.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/nagesh/Pictures/Wallpapers/wallhaven-d8wxw3_1920x1200.png"
+path = "/home/nagesh/Pictures/Wallpapers/wallhaven-wyoywq_1920x1200.png"
+
+[widget.audio_visualizer]
+width = 177
 
 [widget.widget]
 type = "blackbartblues/keymap:widget"
-
-[widget.widget_2]
-type = "omerfuyar/plugin-hub:widget"

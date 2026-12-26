@@ -75,3 +75,8 @@ for _, d in ipairs({ "left", "right", "up", "down" }) do
     -- Minimize & Restore
     hl.bind("SUPER + M", hl.dsp.exec_cmd([[noctalia msg plugin fr4j4/hyprland-minimize:service all minimize]]), { description = "minimize window" })
     hl.bind("SUPER + R", hl.dsp.exec_cmd([[noctalia msg plugin fr4j4/hyprland-minimize:service all restore-last]]), { description = "restore last window" })
+
+require("rice")
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()

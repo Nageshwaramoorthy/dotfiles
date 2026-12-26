@@ -1,0 +1,18 @@
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = ["hyprland", "kitty", "gtk3", "gtk4", "cava", "btop"]
+
+[wallpaper]
+enabled = true
+directory = "~/Pictures/Wallpapers"
+fill_mode = "crop"
+transition_duration = 1200
+
+[lockscreen]
+enabled = true
+blurred_desktop = true
